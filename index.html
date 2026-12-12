@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101d35">
+<meta name="description" content="Al Sheikh Repairing Center — repair service for juicers, blenders, water heaters and electric heaters.">
+<title>Al Sheikh Repairing Center | Appliance Repair</title>
+<style>
+:root{--navy:#101d35;--navy2:#182b4a;--ink:#17243b;--muted:#68758a;--orange:#ff7548;--cyan:#38c6d5;--lime:#c7e86b;--paper:#f4f7fb;--white:#fff;--line:#e5eaf1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;padding:28px 16px 40px}
+a{color:inherit}.page{max-width:920px;margin:0 auto;background:#fff;border-radius:30px;overflow:hidden;box-shadow:0 24px 80px rgba(16,29,53,.13)}
+.topline{height:8px;background:linear-gradient(90deg,var(--orange) 0 33%,var(--cyan) 33% 67%,var(--lime) 67%)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 83% 20%,rgba(56,198,213,.25),transparent 26%),radial-gradient(circle at 10% 100%,rgba(255,117,72,.2),transparent 30%),linear-gradient(135deg,#101d35,#1c3558);color:#fff;padding:54px 58px 48px;min-height:330px;display:flex;align-items:center}
+.hero:after{content:"";position:absolute;z-index:-1;width:330px;height:330px;border:1px solid rgba(255,255,255,.13);border-radius:50%;right:7%;top:-100px;box-shadow:0 0 0 34px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}
+.hero-copy{max-width:560px;position:relative;z-index:2}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#dce8f6;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}.eyebrow i{width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 0 4px rgba(199,232,107,.13)}h1{font-size:clamp(34px,6vw,58px);line-height:1.02;letter-spacing:-2px;margin:22px 0 13px;max-width:600px}.subtitle{font-size:18px;color:#c8d6e9;margin:0;line-height:1.55}.hero-art{position:absolute;right:4%;bottom:0;width:36%;max-width:310px;min-width:210px;opacity:.98;filter:drop-shadow(0 18px 24px rgba(0,0,0,.22))}.hero-art svg{width:100%;height:auto;display:block}
+.content{padding:42px 58px 36px}.intro-row{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.section-kicker{color:#e56c43;font-size:11px;font-weight:900;letter-spacing:2px;text-transform:uppercase;margin:0 0 8px}.intro-row h2{font-size:29px;letter-spacing:-.8px;margin:0}.intro-row p{margin:0;color:var(--muted);font-size:14px;max-width:310px;line-height:1.55;text-align:right}
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.service{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;transition:transform .2s,box-shadow .2s}.service:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(16,29,53,.09)}.visual{height:142px;display:grid;place-items:center;overflow:hidden}.visual svg{width:90%;height:125px}.v1{background:linear-gradient(145deg,#fff0e9,#ffe0d1)}.v2{background:linear-gradient(145deg,#e5fbfd,#c9f3f5)}.v3{background:linear-gradient(145deg,#fff5d9,#ffe9a7)}.v4{background:linear-gradient(145deg,#eef2ff,#dce5ff)}.service-copy{padding:16px 15px 18px}.service-copy h3{font-size:16px;margin:0 0 5px;letter-spacing:-.2px}.service-copy p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
+.cta-panel{margin-top:32px;background:linear-gradient(110deg,#f1f8f8,#f4f7ff);border:1px solid #e1ebef;border-radius:24px;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:20px}.cta-text h2{font-size:22px;margin:0 0 6px;letter-spacing:-.5px}.cta-text p{color:var(--muted);font-size:13px;margin:0}.buttons{display:flex;gap:10px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:13px;text-decoration:none;font-weight:800;font-size:14px;transition:transform .2s,filter .2s;white-space:nowrap}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 18px rgba(255,117,72,.22)}.btn-secondary{background:var(--navy);color:#fff}.btn svg{width:18px;height:18px}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.info-card{border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;gap:14px;align-items:center}.info-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;flex:none;background:#fff0e9;color:#e56c43}.info-card:nth-child(2) .info-icon{background:#e5fbfd;color:#1497a8}.info-icon svg{width:23px;height:23px}.info-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:900;color:#8792a2;margin-bottom:5px}.info-value{font-size:15px;font-weight:800;line-height:1.5}.info-value a{text-decoration:none}.foot{background:var(--navy);color:#c4d0df;text-align:center;padding:22px 18px;font-size:12px}.foot strong{color:#fff}
+@media(max-width:720px){body{padding:12px}.page{border-radius:22px}.hero{padding:40px 27px 36px;min-height:310px}.hero-copy{max-width:70%}.hero-art{right:-3%;width:39%;min-width:150px}.content{padding:32px 24px 26px}.services{grid-template-columns:repeat(2,minmax(0,1fr))}.visual{height:132px}.intro-row{align-items:start;flex-direction:column}.intro-row p{text-align:left}.cta-panel{align-items:flex-start;flex-direction:column}.buttons{width:100%}.btn{flex:1}.info{grid-template-columns:1fr}}
+@media(max-width:390px){.hero{padding:34px 20px;min-height:290px}.hero-copy{max-width:76%}h1{font-size:34px}.subtitle{font-size:15px}.hero-art{right:-9%;width:42%;min-width:130px}.content{padding:28px 17px 22px}.service-copy{padding:13px}.service-copy h3{font-size:14px}.visual{height:115px}.visual svg{height:105px}.btn{font-size:12px;padding:14px 12px}.cta-panel{padding:19px}}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="topline"></div>
+<header class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><i></i> Small Appliance Repair</div>
+    <h1>Al Sheikh<br>Repairing Center</h1>
+    <p class="subtitle">Careful repairs for the everyday appliances you rely on.</p>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 300 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="155" cy="245" rx="122" ry="16" fill="#071426" opacity=".38"/>
+      <path d="M72 68h75l-8 35H81L72 68Z" fill="#EAF8FB" stroke="#A7DCE2" stroke-width="4"/>
+      <path d="M86 103v77c0 18 11 31 25 31s25-13 25-31v-77" fill="#38C6D5" stroke="#D9F7F8" stroke-width="5"/>
+      <path d="M93 135h36v39c0 13-8 22-18 22s-18-9-18-22v-39Z" fill="#F7FFFF" opacity=".88"/>
+      <path d="M105 210v17m14-17v17m-23 0h32" stroke="#EAF8FB" stroke-width="7" stroke-linecap="round"/>
+      <path d="M176 84h64l-8 26h-48l-8-26Z" fill="#FF7548" stroke="#FFD2C2" stroke-width="4"/>
+      <path d="M184 110v82c0 16 10 27 24 27s24-11 24-27v-82" fill="#F9FCFF" stroke="#FFD2C2" stroke-width="5"/>
+      <path d="M190 150h36" stroke="#FF7548" stroke-width="7" stroke-linecap="round"/>
+      <path d="M194 219v14m28-14v14m-34 0h40" stroke="#F9FCFF" stroke-width="7" stroke-linecap="round"/>
+      <path d="M154 42c-10 12-10 20 0 28m16-28c-10 12-10 20 0 28" stroke="#C7E86B" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="58" cy="115" r="8" fill="#FF7548"/><circle cx="255" cy="55" r="7" fill="#C7E86B"/>
+    </svg>
+  </div>
+</header>
+<section class="content">
+  <div class="intro-row"><div><p class="section-kicker">What we repair</p><h2>Small appliances.<br>Expert attention.</h2></div><p>Repair service for selected household electrical appliances. Contact the shop to discuss your repair.</p></div>
+  <div class="services">
+    <article class="service"><div class="visual v1"><svg viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><ellipse cx="90" cy="115" rx="48" ry="7" fill="#e5b5a5"/><path d="M56 24h68l-8 24H64l-8-24Z" fill="#fff" stroke="#e77b5c" stroke-width="4"/><path d="M65 48h50v43c0 13-10 22-25 22S65 104 65 91V48Z" fill="#ff7953" stroke="#d95738" stroke-width="4"/><path d="M72 62h36v24H72z" fill="#fff" opacity=".9"/><path d="M90 24V9m0 0 13 7" stroke="#e77b5c" stroke-width="5" stroke-linecap="round"/><path d="M79 113v7m22-7v7" stroke="#7d4a3d" stroke-width="4" stroke-linecap="round"/></svg></div><div class="service-copy"><h3>Juicers &amp; Blenders</h3><p>Motor, switch and common appliance faults.</p></div></article>
+    <article class="service"><div class="visual v2"><svg viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><path d="M61 25h58l-6 83H67l-6-83Z" fill="#f8ffff" stroke="#28aebe" stroke-width="4"/><path d="M72 16h36v9H72z" fill="#38c6d5"/><path d="M75 45h30" stroke="#38c6d5" stroke-width="5" stroke-linecap="round"/><path d="M90 54c-11 12-11 19 0 27 11-8 11-15 0-27Z" fill="#38c6d5"/><path d="M77 108v8m26-8v8" stroke="#168b9a" stroke-width="5" stroke-linecap="round"/><path d="M119 40h15v28" stroke="#168b9a" stroke-width="5" stroke-linecap="round"/><path d="M134 68c0 8-12 8-12 0" stroke="#168b9a" stroke-width="5" stroke-linecap="round"/></svg></div><div class="service-copy"><h3>Water Heaters</h3><p>Repair support for small water-heating units.</p></div></article>
+    <article class="service"><div class="visual v3"><svg viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><path d="M55 105h70l-8-17H63l-8 17Z" fill="#f8b83f" stroke="#d28b16" stroke-width="4"/><path d="M65 88V53c0-16 11-28 25-28s25 12 25 28v35" fill="#fffaf0" stroke="#d99b2e" stroke-width="4"/><path d="M90 16c-12 12 12 16 0 29m-17-22c-12 12 12 16 0 29m34-29c-12 12 12 16 0 29" stroke="#ff7548" stroke-width="5" stroke-linecap="round"/><path d="M77 65h26" stroke="#e9b34e" stroke-width="5" stroke-linecap="round"/><path d="M72 105v8m36-8v8" stroke="#a16a1b" stroke-width="4" stroke-linecap="round"/></svg></div><div class="service-copy"><h3>Electric Heaters</h3><p>Checks and repairs for small electric heaters.</p></div></article>
+    <article class="service"><div class="visual v4"><svg viewBox="0 0 180 130" xmlns="http://www.w3.org/2000/svg"><path d="m105 22 15 15-44 44-15-15 44-44Z" fill="#9ba9c9" stroke="#52658e" stroke-width="4"/><path d="m111 16 9-9 21 21-9 9-21-21Z" fill="#dbe4fa" stroke="#52658e" stroke-width="4"/><path d="m60 70 15 15-13 13-15-15 13-13Z" fill="#ff9b71" stroke="#b95a3a" stroke-width="4"/><path d="m48 83-19 19 13 13 19-19" fill="#f6c4ae" stroke="#b95a3a" stroke-width="4"/><path d="m113 76 24 24m-12-32 20 20" stroke="#52658e" stroke-width="6" stroke-linecap="round"/><circle cx="91" cy="100" r="8" fill="#c7e86b"/></svg></div><div class="service-copy"><h3>Other Small Appliances</h3><p>Ask us about selected household electrical items.</p></div></article>
+  </div>
+  <div class="cta-panel"><div class="cta-text"><h2>Need a repair?</h2><p>Find the shop or call to ask about your appliance.</p></div><div class="buttons"><a class="btn btn-primary" href="https://maps.app.goo.gl/mB2HJULBiSTAXY8G9?g_st=ic" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Shop Location</a><a class="btn btn-secondary" href="tel:03004626772"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7.2 10a16 16 0 0 0 6 6l1.6-1.8a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.5 1.8Z"/></svg> Call Shop</a></div></div>
+  <div class="info">
+    <div class="info-card"><div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7.2 10a16 16 0 0 0 6 6l1.6-1.8a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.5 1.8Z"/></svg></div><div><div class="info-label">Call the shop</div><div class="info-value"><a href="tel:03004626772">0300 4626772</a></div></div></div>
+    <div class="info-card"><div class="info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><div class="info-label">Opening hours</div><div class="info-value">Mon–Sat: 10 AM – 9 PM<br>Sunday: Closed</div></div></div>
+  </div>
+</section>
+<footer class="foot"><strong>Al Sheikh Repairing Center</strong> · Small Home Appliance Repair</footer>
+</main>
+</body>
+</html>
